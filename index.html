@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Excusa - UPNFM</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="pdf.css">
+  <link rel="icon" href="logoUPNFMfbc.BjKpCzrX.png" type="image/x-icon">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <div class="contenedor-formulario-visible">
+    
+    <!-- ENCABEZADO CON LOGOS -->
+    <div class="encabezado">
+      <img src="CRU Danli.png" alt="Logo UPNFM Izquierdo">
+      <h1>UNIVERSIDAD PEDAGÓGICA NACIONAL <br> FRANCISCO MORAZÁN</h1>
+      <img src="Vives.png" alt="Logo UPNFM Derecho">
+    </div>
+
+    <h2>Formulario de Excusa</h2>
+
+    <form id="formularioExcusa">
+      <div class="campo">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" required>
+      </div>
+
+      <div class="campo">
+        <label for="registro">Registro:</label>
+        <input type="text" id="registro" required>
+      </div>
+
+      <div class="campo">
+        <label for="carrera">Carrera:</label>
+        <input type="text" id="carrera" required>
+      </div>
+
+      <div class="campo">
+        <label for="razones">Por razones de:</label>
+        <select id="razones" required>
+          <option value="" disabled selected>-- Seleccione un motivo --</option>
+          <option value="Motivos Personales">Motivos Personales</option>
+          <option value="Incapacidad Médica">Incapacidad Médica</option>
+          <option value="Emergencia Familiar">Emergencia Familiar</option>
+          <option value="Otro">Otro</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="fechas">Fechas de los días excusados:</label>
+        <input type="text" id="fechas" placeholder="Ej: 01 al 03 de Septiembre" required>
+      </div>
+
+      <button type="submit">Generar PDF de Excusa</button>
+    </form>
+  </div>
+
+
+
+  <div id="contenedor-plantilla"></div> 
+  <div id="plantilla-pdf">
+    <div class="barra-azul-pdf"></div>
+  <div class="header-pdf-container">
+    <img id="logo-upnfm" src="CRU Danli.png" alt="Logo UPNFM">
+    <div class="header-text-pdf">
+      <p>UNIVERSIDAD PEDAGÓGICA NACIONAL</p>
+      <p>FRANCISCO MORAZÁN</p>
+      <p>VICERRECTORÍA ACADÉMICA</p>
+      <p>CENTRO REGIONAL UNIVERSITARIO DANLÍ</p>
+    </div>
+    <img id="logo-vives" src="Vives.png" alt="Logo Vives">
+  </div>
+    <div class="barra-azul-pdf"></div>
+
+  <div class="bloque-naranja-pdf">
+    <p>EXCUSA</p>
+  </div>
+
+  <div class="content-pdf">
+    <p class="intro-pdf">Estimado Compañero Docente.</p>
+    <p class="intro-pdf">
+      La Vicerrectoría de Servicios Estudiantiles después de revisar las evidencias
+      recibidas del interesado, presenta excusa del estudiante:
+    </p>
+
+    <div class="campos-pdf">
+      <div class="campo-linea-pdf"><label>Nombre completo:</label><span id="pdf-nombre"></span></div>
+      <div class="campo-linea-pdf"><label>Registro:</label><span id="pdf-registro"></span></div>
+      <div class="campo-linea-pdf"><label>Carrera:</label><span id="pdf-carrera"></span></div>
+      <div class="campo-linea-pdf"><label>Por razones de:</label><span id="pdf-razones"></span></div>
+      <div class="campo-linea-pdf"><label>Fechas de los días excusados:</label><span id="pdf-fechas"></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="barra-azul-pdf"></div>
+  <script src="script.js"></script>
+</body>
+</html>

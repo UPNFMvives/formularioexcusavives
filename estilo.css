@@ -1,0 +1,115 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fefefe;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px;
+}
+
+/* ====== CONTENEDOR PRINCIPAL ====== */
+.contenedor-formulario-visible {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  width: 480px;
+  border: 1px solid #ddd;
+}
+
+/* ====== ENCABEZADO INSTITUCIONAL ====== */
+.encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.encabezado img {
+  width: 70px;
+  height: auto;
+  max-width: 90px;
+  max-height: 65px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  display: block;
+}
+
+.encabezado img[alt*="Izquierdo"],
+.encabezado img[src*="CRU Danli"] {
+  background: #fff;
+  border: 0px solid #ffffff;
+  padding: 2px 4px;
+  margin-right: 8px;
+}
+
+.encabezado h1 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #004494;
+  text-align: center;
+  flex: 1;
+  margin: 0 10px;
+}
+
+/* ====== TITULO DEL FORMULARIO ====== */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ====== CAMPOS DEL FORMULARIO ====== */
+.campo {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.campo input, 
+.campo select {
+  padding: 9px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.2s ease-in-out;
+}
+
+.campo input:focus,
+.campo select:focus {
+  border-color: #004494;
+  outline: none;
+}
+
+/* ====== BOTÓN ====== */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #004494;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #003366;
+}
+
